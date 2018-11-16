@@ -1,4 +1,3 @@
-Welcome to the Little-Bean-storage wiki!
 -2018-11-13  
  컴포넌트들이 회전되지 않던 문제 수정  
  체력 30%미만으로 하락시 경고등 켜지도록 수정  
